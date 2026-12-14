@@ -1,0 +1,7 @@
+config.json
+device_name.txt
+devices.json
+last_sent.hash
+*.exe
+*.pdb
+*.log
